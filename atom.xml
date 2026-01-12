@@ -6,7 +6,7 @@
   <link href="http://blog.huaeryi.top/atom.xml" rel="self"/>
   
   <link href="http://blog.huaeryi.top/"/>
-  <updated>2025-08-21T17:30:17.542Z</updated>
+  <updated>2025-12-27T11:51:31.000Z</updated>
   <id>http://blog.huaeryi.top/</id>
   
   <author>
@@ -17,11 +17,66 @@
   <generator uri="https://hexo.io/">Hexo</generator>
   
   <entry>
+    <title>Pwn ret2text</title>
+    <link href="http://blog.huaeryi.top/2025/12/27/Pwn-ret2text/"/>
+    <id>http://blog.huaeryi.top/2025/12/27/Pwn-ret2text/</id>
+    <published>2025-12-27T11:22:46.000Z</published>
+    <updated>2025-12-27T11:51:31.000Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;h2 id=&quot;攻击原理&quot;&gt;攻击原理&lt;/h2&gt;
+&lt;h2 id=&quot;例题&quot;&gt;例题&lt;/h2&gt;
+&lt;h3 id=&quot;玄武杯-2025-ret2text-64&quot;&gt;[玄武杯 2025]ret2text 64&lt;/h3&gt;
+&lt;p&gt;&lt;a</summary>
+        
+      
+    
+    
+    
+    <category term="CTF" scheme="http://blog.huaeryi.top/categories/CTF/"/>
+    
+    
+    <category term="pwn" scheme="http://blog.huaeryi.top/tags/pwn/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Pwn Tools</title>
+    <link href="http://blog.huaeryi.top/2025/12/27/Pwn-Tools/"/>
+    <id>http://blog.huaeryi.top/2025/12/27/Pwn-Tools/</id>
+    <published>2025-12-27T11:07:05.000Z</published>
+    <updated>2025-12-27T11:31:00.000Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;h2 id=&quot;pwntools&quot;&gt;pwntools&lt;/h2&gt;
+&lt;h3 id=&quot;模板&quot;&gt;模板&lt;/h3&gt;
+&lt;figure class=&quot;highlight python&quot;&gt;&lt;table&gt;&lt;tr&gt;&lt;td class=&quot;gutter&quot;&gt;&lt;pre&gt;&lt;span</summary>
+        
+      
+    
+    
+    
+    <category term="CTF" scheme="http://blog.huaeryi.top/categories/CTF/"/>
+    
+    
+    <category term="pwn" scheme="http://blog.huaeryi.top/tags/pwn/"/>
+    
+  </entry>
+  
+  <entry>
     <title>AtCoder Beginner Contest 419</title>
     <link href="http://blog.huaeryi.top/2025/08/20/AtCoder-Beginner-Contest-419/"/>
     <id>http://blog.huaeryi.top/2025/08/20/AtCoder-Beginner-Contest-419/</id>
     <published>2025-08-19T18:27:05.000Z</published>
-    <updated>2025-08-21T17:30:17.542Z</updated>
+    <updated>2025-12-27T11:08:35.000Z</updated>
     
     
       
@@ -48,7 +103,7 @@
     <link href="http://blog.huaeryi.top/2023/11/13/CSAPP-bomblab/"/>
     <id>http://blog.huaeryi.top/2023/11/13/CSAPP-bomblab/</id>
     <published>2023-11-13T13:54:06.000Z</published>
-    <updated>2023-11-13T14:19:14.247Z</updated>
+    <updated>2023-11-13T14:19:14.000Z</updated>
     
     
     <summary type="html">&lt;h3 id=&quot;Intro&quot;&gt;Intro&lt;/h3&gt;
@@ -73,11 +128,11 @@
     <link href="http://blog.huaeryi.top/2023/11/11/CSAPP-datalab/"/>
     <id>http://blog.huaeryi.top/2023/11/11/CSAPP-datalab/</id>
     <published>2023-11-11T05:46:54.000Z</published>
-    <updated>2023-11-13T13:53:41.855Z</updated>
+    <updated>2023-11-13T13:53:41.000Z</updated>
     
     
     <summary type="html">&lt;p&gt;突发奇想，重做下CSAPP的lab，顺便把以前没做完的补上，希望能坚持下来&lt;/p&gt;
-&lt;h3 id=&quot;Links-6&quot;&gt;Links&lt;/h3&gt;
+&lt;h3 id=&quot;Links-5&quot;&gt;Links&lt;/h3&gt;
 &lt;ul class=&quot;lvl-0&quot;&gt;
 &lt;li class=&quot;lvl-2&quot;&gt;&lt;a href=&quot;http://csapp.cs.cmu.edu/3e/labs.html&quot;&gt;lab download&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</summary>
@@ -98,7 +153,7 @@
     <link href="http://blog.huaeryi.top/2023/11/08/Latex/"/>
     <id>http://blog.huaeryi.top/2023/11/08/Latex/</id>
     <published>2023-11-08T04:39:59.000Z</published>
-    <updated>2023-11-08T04:42:34.385Z</updated>
+    <updated>2023-11-08T04:42:34.000Z</updated>
     
     
       
@@ -128,7 +183,7 @@
     <link href="http://blog.huaeryi.top/2023/11/04/hackergame2023/"/>
     <id>http://blog.huaeryi.top/2023/11/04/hackergame2023/</id>
     <published>2023-11-04T12:01:38.000Z</published>
-    <updated>2023-11-04T14:37:53.715Z</updated>
+    <updated>2023-11-04T14:37:53.000Z</updated>
     
     
     <summary type="html">&lt;h2 id=&quot;Hackergame2023-writeup-by-huayi&quot;&gt;Hackergame2023 writeup by huayi&lt;/h2&gt;
@@ -151,7 +206,7 @@
     <link href="http://blog.huaeryi.top/2023/10/20/About-Physics/"/>
     <id>http://blog.huaeryi.top/2023/10/20/About-Physics/</id>
     <published>2023-10-20T02:18:49.000Z</published>
-    <updated>2023-10-20T02:20:57.226Z</updated>
+    <updated>2023-10-20T02:20:57.000Z</updated>
     
     
     <summary type="html">&lt;h3 id=&quot;Introduction-2&quot;&gt;Introduction&lt;/h3&gt;
@@ -173,10 +228,10 @@
     <link href="http://blog.huaeryi.top/2023/09/22/MIT-6-858/"/>
     <id>http://blog.huaeryi.top/2023/09/22/MIT-6-858/</id>
     <published>2023-09-22T10:42:52.000Z</published>
-    <updated>2023-09-22T10:51:09.814Z</updated>
+    <updated>2023-09-22T10:51:09.000Z</updated>
     
     
-    <summary type="html">&lt;h3 id=&quot;Links-11&quot;&gt;Links&lt;/h3&gt;
+    <summary type="html">&lt;h3 id=&quot;Links-12&quot;&gt;Links&lt;/h3&gt;
 &lt;ul class=&quot;lvl-0&quot;&gt;
 &lt;li class=&quot;lvl-2&quot;&gt;&lt;a href=&quot;http://css.csail.mit.edu/6.858/2022/&quot;&gt;课程主页&lt;/a&gt;&lt;/li&gt;
 &lt;li class=&quot;lvl-2&quot;&gt;&lt;a href=&quot;https://www.bilibili.com/video/BV1Jp4y167N5&quot;&gt;课程视频&lt;/a&gt;&lt;/li&gt;
@@ -198,7 +253,7 @@
     <link href="http://blog.huaeryi.top/2023/09/18/mkdocs/"/>
     <id>http://blog.huaeryi.top/2023/09/18/mkdocs/</id>
     <published>2023-09-18T05:12:12.000Z</published>
-    <updated>2023-09-18T05:15:04.750Z</updated>
+    <updated>2023-09-18T05:15:04.000Z</updated>
     
     
     <summary type="html">&lt;h3 id=&quot;使用记录&quot;&gt;使用记录&lt;/h3&gt;
@@ -220,7 +275,7 @@
     <link href="http://blog.huaeryi.top/2023/09/03/algorithm-note/"/>
     <id>http://blog.huaeryi.top/2023/09/03/algorithm-note/</id>
     <published>2023-09-03T12:21:34.000Z</published>
-    <updated>2025-08-20T09:59:10.187Z</updated>
+    <updated>2025-08-20T09:59:10.000Z</updated>
     
     
     <summary type="html">&lt;h3 id=&quot;Intro-4&quot;&gt;Intro&lt;/h3&gt;
@@ -243,7 +298,7 @@
     <link href="http://blog.huaeryi.top/2023/08/25/CS161-Project-1/"/>
     <id>http://blog.huaeryi.top/2023/08/25/CS161-Project-1/</id>
     <published>2023-08-25T08:54:26.000Z</published>
-    <updated>2023-08-25T09:00:06.131Z</updated>
+    <updated>2023-08-25T09:00:06.000Z</updated>
     
     
     <summary type="html">&lt;h3 id=&quot;Project1&quot;&gt;Project1&lt;/h3&gt;
@@ -271,7 +326,7 @@
     <link href="http://blog.huaeryi.top/2023/08/20/CS161/"/>
     <id>http://blog.huaeryi.top/2023/08/20/CS161/</id>
     <published>2023-08-20T03:50:40.000Z</published>
-    <updated>2023-09-22T10:21:39.385Z</updated>
+    <updated>2023-09-22T10:21:39.000Z</updated>
     
     
     <summary type="html">&lt;blockquote&gt;
@@ -314,7 +369,7 @@
     <link href="http://blog.huaeryi.top/2023/07/31/STM32MCU/"/>
     <id>http://blog.huaeryi.top/2023/07/31/STM32MCU/</id>
     <published>2023-07-31T01:23:35.000Z</published>
-    <updated>2023-07-31T01:26:51.811Z</updated>
+    <updated>2023-07-31T01:26:51.000Z</updated>
     
     
     <summary type="html">&lt;h3 id=&quot;Links-19&quot;&gt;Links&lt;/h3&gt;
@@ -327,9 +382,9 @@
     <category term="电子&amp;嵌入式" scheme="http://blog.huaeryi.top/categories/%E7%94%B5%E5%AD%90-%E5%B5%8C%E5%85%A5%E5%BC%8F/"/>
     
     
-    <category term="C" scheme="http://blog.huaeryi.top/tags/C/"/>
-    
     <category term="MCU" scheme="http://blog.huaeryi.top/tags/MCU/"/>
+    
+    <category term="C" scheme="http://blog.huaeryi.top/tags/C/"/>
     
     <category term="STM32" scheme="http://blog.huaeryi.top/tags/STM32/"/>
     
@@ -340,7 +395,7 @@
     <link href="http://blog.huaeryi.top/2023/07/29/51MCU/"/>
     <id>http://blog.huaeryi.top/2023/07/29/51MCU/</id>
     <published>2023-07-29T03:36:00.000Z</published>
-    <updated>2023-08-16T11:21:28.108Z</updated>
+    <updated>2023-08-16T11:21:28.000Z</updated>
     
     
     <summary type="html">&lt;h3 id=&quot;Links&quot;&gt;Links&lt;/h3&gt;
@@ -353,11 +408,11 @@
     <category term="电子&amp;嵌入式" scheme="http://blog.huaeryi.top/categories/%E7%94%B5%E5%AD%90-%E5%B5%8C%E5%85%A5%E5%BC%8F/"/>
     
     
-    <category term="C" scheme="http://blog.huaeryi.top/tags/C/"/>
-    
     <category term="8051" scheme="http://blog.huaeryi.top/tags/8051/"/>
     
     <category term="MCU" scheme="http://blog.huaeryi.top/tags/MCU/"/>
+    
+    <category term="C" scheme="http://blog.huaeryi.top/tags/C/"/>
     
   </entry>
   
@@ -366,7 +421,7 @@
     <link href="http://blog.huaeryi.top/2023/07/23/weblab-Week-1/"/>
     <id>http://blog.huaeryi.top/2023/07/23/weblab-Week-1/</id>
     <published>2023-07-23T15:31:46.000Z</published>
-    <updated>2023-07-26T12:45:42.938Z</updated>
+    <updated>2023-07-26T12:45:42.000Z</updated>
     
     
     <summary type="html">&lt;h3 id=&quot;Intro-6&quot;&gt;Intro&lt;/h3&gt;
@@ -395,7 +450,7 @@
     <link href="http://blog.huaeryi.top/2023/07/05/Hung-yi-Lee-ML-Lecture3/"/>
     <id>http://blog.huaeryi.top/2023/07/05/Hung-yi-Lee-ML-Lecture3/</id>
     <published>2023-07-05T10:40:43.000Z</published>
-    <updated>2023-07-05T10:49:23.748Z</updated>
+    <updated>2023-07-05T10:49:23.000Z</updated>
     
     
     <summary type="html">&lt;h3 id=&quot;Convolutional-Neural-Network-CNN&quot;&gt;Convolutional Neural Network(CNN)&lt;/h3&gt;
@@ -417,7 +472,7 @@
     <link href="http://blog.huaeryi.top/2023/07/05/Hung-yi-Lee-ML-Lecture2/"/>
     <id>http://blog.huaeryi.top/2023/07/05/Hung-yi-Lee-ML-Lecture2/</id>
     <published>2023-07-05T10:30:28.000Z</published>
-    <updated>2023-10-13T05:45:35.366Z</updated>
+    <updated>2023-10-13T05:45:35.000Z</updated>
     
     
       
@@ -445,7 +500,7 @@
     <link href="http://blog.huaeryi.top/2023/06/19/jupyter/"/>
     <id>http://blog.huaeryi.top/2023/06/19/jupyter/</id>
     <published>2023-06-19T11:42:48.000Z</published>
-    <updated>2023-06-19T11:46:39.647Z</updated>
+    <updated>2023-06-19T11:46:39.000Z</updated>
     
     
     <summary type="html">&lt;h3 id=&quot;Intro-5&quot;&gt;Intro&lt;/h3&gt;
@@ -471,7 +526,7 @@
     <link href="http://blog.huaeryi.top/2023/06/10/Common-Code/"/>
     <id>http://blog.huaeryi.top/2023/06/10/Common-Code/</id>
     <published>2023-06-10T08:47:39.000Z</published>
-    <updated>2023-06-12T16:01:01.042Z</updated>
+    <updated>2023-06-12T16:01:01.000Z</updated>
     
     
     <summary type="html">&lt;h3 id=&quot;ASCII码&quot;&gt;ASCII码&lt;/h3&gt;
@@ -487,44 +542,6 @@
     
     
     <category term="ASCII" scheme="http://blog.huaeryi.top/tags/ASCII/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>USTC Computer Networking Chapter8</title>
-    <link href="http://blog.huaeryi.top/2023/06/04/USTC-Computer-Networking-Chapter8/"/>
-    <id>http://blog.huaeryi.top/2023/06/04/USTC-Computer-Networking-Chapter8/</id>
-    <published>2023-06-04T13:06:10.000Z</published>
-    <updated>2023-06-05T11:03:58.087Z</updated>
-    
-    
-    <summary type="html">&lt;h3 id=&quot;第八章-网络安全&quot;&gt;第八章 网络安全&lt;/h3&gt;</summary>
-    
-    
-    
-    <category term="计算机网络" scheme="http://blog.huaeryi.top/categories/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/"/>
-    
-    
-    <category term="Network" scheme="http://blog.huaeryi.top/tags/Network/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>USTC Computer Networking Chapter6</title>
-    <link href="http://blog.huaeryi.top/2023/06/03/USTC-Computer-Networking-Chapter6/"/>
-    <id>http://blog.huaeryi.top/2023/06/03/USTC-Computer-Networking-Chapter6/</id>
-    <published>2023-06-03T12:14:30.000Z</published>
-    <updated>2023-06-04T11:52:20.655Z</updated>
-    
-    
-    <summary type="html">&lt;h3 id=&quot;第六章-链路层和局域网&quot;&gt;第六章 链路层和局域网&lt;/h3&gt;</summary>
-    
-    
-    
-    <category term="计算机网络" scheme="http://blog.huaeryi.top/categories/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/"/>
-    
-    
-    <category term="Network" scheme="http://blog.huaeryi.top/tags/Network/"/>
     
   </entry>
   
