@@ -6,7 +6,7 @@
   <link href="http://blog.huaeryi.top/atom.xml" rel="self"/>
   
   <link href="http://blog.huaeryi.top/"/>
-  <updated>2025-12-27T11:51:31.000Z</updated>
+  <updated>2026-01-26T03:54:24.278Z</updated>
   <id>http://blog.huaeryi.top/</id>
   
   <author>
@@ -17,11 +17,176 @@
   <generator uri="https://hexo.io/">Hexo</generator>
   
   <entry>
+    <title>Rev Python</title>
+    <link href="http://blog.huaeryi.top/2026/01/26/Rev-Python/"/>
+    <id>http://blog.huaeryi.top/2026/01/26/Rev-Python/</id>
+    <published>2026-01-26T03:46:06.000Z</published>
+    <updated>2026-01-26T03:54:24.278Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;h2 id=&quot;常用工具&quot;&gt;常用工具&lt;/h2&gt;
+&lt;h3 id=&quot;反编译工具&quot;&gt;反编译工具&lt;/h3&gt;
+&lt;h4 id=&quot;pylingual&quot;&gt;pylingual&lt;/h4&gt;
+&lt;p&gt;&lt;a</summary>
+        
+      
+    
+    
+    
+    <category term="CTF" scheme="http://blog.huaeryi.top/categories/CTF/"/>
+    
+    
+    <category term="reverse" scheme="http://blog.huaeryi.top/tags/reverse/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Pwn fmtstr</title>
+    <link href="http://blog.huaeryi.top/2026/01/21/Pwn-fmtstr/"/>
+    <id>http://blog.huaeryi.top/2026/01/21/Pwn-fmtstr/</id>
+    <published>2026-01-21T03:58:09.000Z</published>
+    <updated>2026-01-26T03:46:10.686Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;h2 id=&quot;攻击原理-4&quot;&gt;攻击原理&lt;/h2&gt;
+&lt;h3 id=&quot;格式化字符串漏洞概述&quot;&gt;格式化字符串漏洞概述&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;格式化字符串漏洞（Format String Vulnerability）&lt;/strong&gt;</summary>
+        
+      
+    
+    
+    
+    <category term="CTF" scheme="http://blog.huaeryi.top/categories/CTF/"/>
+    
+    
+    <category term="pwn" scheme="http://blog.huaeryi.top/tags/pwn/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Pwn rop</title>
+    <link href="http://blog.huaeryi.top/2026/01/20/Pwn-rop/"/>
+    <id>http://blog.huaeryi.top/2026/01/20/Pwn-rop/</id>
+    <published>2026-01-20T07:14:36.000Z</published>
+    <updated>2026-01-20T07:23:41.813Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;h2 id=&quot;攻击原理-6&quot;&gt;攻击原理&lt;/h2&gt;
+&lt;h3 id=&quot;ROP-技术概述&quot;&gt;ROP 技术概述&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;ROP（Return-Oriented Programming，面向返回的编程）&lt;/strong&gt; 是一种高级的代码复用攻击技术，由</summary>
+        
+      
+    
+    
+    
+    <category term="CTF" scheme="http://blog.huaeryi.top/categories/CTF/"/>
+    
+    
+    <category term="pwn" scheme="http://blog.huaeryi.top/tags/pwn/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Pwn ret2shellcode</title>
+    <link href="http://blog.huaeryi.top/2026/01/20/Pwn-ret2shellcode/"/>
+    <id>http://blog.huaeryi.top/2026/01/20/Pwn-ret2shellcode/</id>
+    <published>2026-01-20T03:36:48.000Z</published>
+    <updated>2026-01-20T03:46:14.887Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;h2 id=&quot;攻击原理-5&quot;&gt;攻击原理&lt;/h2&gt;
+&lt;h3 id=&quot;ret2shellcode-的基本概念&quot;&gt;ret2shellcode 的基本概念&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;ret2shellcode（Return to Shellcode）&lt;/strong&gt;</summary>
+        
+      
+    
+    
+    
+    <category term="CTF" scheme="http://blog.huaeryi.top/categories/CTF/"/>
+    
+    
+    <category term="pwn" scheme="http://blog.huaeryi.top/tags/pwn/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Pwn stack pivot</title>
+    <link href="http://blog.huaeryi.top/2026/01/13/Pwn-stack-pivot/"/>
+    <id>http://blog.huaeryi.top/2026/01/13/Pwn-stack-pivot/</id>
+    <published>2026-01-13T08:05:17.000Z</published>
+    <updated>2026-01-20T09:51:57.476Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;h2 id=&quot;攻击原理-3&quot;&gt;攻击原理&lt;/h2&gt;
+&lt;h3 id=&quot;Stack-Pivot-的提出背景&quot;&gt;Stack Pivot 的提出背景&lt;/h3&gt;
+&lt;p&gt;在实际的栈溢出利用中，经常会遇到以下情况：&lt;/p&gt;
+&lt;ol&gt;
+&lt;li</summary>
+        
+      
+    
+    
+    
+    <category term="CTF" scheme="http://blog.huaeryi.top/categories/CTF/"/>
+    
+    
+    <category term="pwn" scheme="http://blog.huaeryi.top/tags/pwn/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Pwn ret2libc</title>
+    <link href="http://blog.huaeryi.top/2026/01/13/Pwn-ret2libc/"/>
+    <id>http://blog.huaeryi.top/2026/01/13/Pwn-ret2libc/</id>
+    <published>2026-01-13T08:01:21.000Z</published>
+    <updated>2026-01-20T03:40:31.309Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;h2 id=&quot;攻击原理-2&quot;&gt;攻击原理&lt;/h2&gt;
+&lt;h3 id=&quot;ret2libc-的提出背景&quot;&gt;ret2libc 的提出背景&lt;/h3&gt;
+&lt;p&gt;当程序开启了 &lt;strong&gt;NX（No Execute）保护&lt;/strong&gt;时，栈被标记为不可执行，无法直接在栈上执行</summary>
+        
+      
+    
+    
+    
+    <category term="CTF" scheme="http://blog.huaeryi.top/categories/CTF/"/>
+    
+    
+    <category term="pwn" scheme="http://blog.huaeryi.top/tags/pwn/"/>
+    
+  </entry>
+  
+  <entry>
     <title>Pwn ret2text</title>
     <link href="http://blog.huaeryi.top/2025/12/27/Pwn-ret2text/"/>
     <id>http://blog.huaeryi.top/2025/12/27/Pwn-ret2text/</id>
     <published>2025-12-27T11:22:46.000Z</published>
-    <updated>2025-12-27T11:51:31.000Z</updated>
+    <updated>2026-01-20T07:14:40.049Z</updated>
     
     
       
@@ -29,9 +194,8 @@
         
         
     <summary type="html">&lt;h2 id=&quot;攻击原理&quot;&gt;攻击原理&lt;/h2&gt;
-&lt;h2 id=&quot;例题&quot;&gt;例题&lt;/h2&gt;
-&lt;h3 id=&quot;玄武杯-2025-ret2text-64&quot;&gt;[玄武杯 2025]ret2text 64&lt;/h3&gt;
-&lt;p&gt;&lt;a</summary>
+&lt;h3 id=&quot;栈的基本结构&quot;&gt;栈的基本结构&lt;/h3&gt;
+&lt;p&gt;在程序执行过程中，每个函数调用都会在栈上分配一段内存空间，称为&lt;strong&gt;栈帧（Stack</summary>
         
       
     
@@ -49,7 +213,7 @@
     <link href="http://blog.huaeryi.top/2025/12/27/Pwn-Tools/"/>
     <id>http://blog.huaeryi.top/2025/12/27/Pwn-Tools/</id>
     <published>2025-12-27T11:07:05.000Z</published>
-    <updated>2025-12-27T11:31:00.000Z</updated>
+    <updated>2026-01-20T03:50:08.329Z</updated>
     
     
       
@@ -57,8 +221,9 @@
         
         
     <summary type="html">&lt;h2 id=&quot;pwntools&quot;&gt;pwntools&lt;/h2&gt;
+&lt;p&gt;pwntools 是 CTF Pwn 题最常用的 Python 库，提供了与二进制程序交互、调试、ROP 链构造等功能。&lt;/p&gt;
 &lt;h3 id=&quot;模板&quot;&gt;模板&lt;/h3&gt;
-&lt;figure class=&quot;highlight python&quot;&gt;&lt;table&gt;&lt;tr&gt;&lt;td class=&quot;gutter&quot;&gt;&lt;pre&gt;&lt;span</summary>
+&lt;figure</summary>
         
       
     
@@ -387,161 +552,6 @@
     <category term="C" scheme="http://blog.huaeryi.top/tags/C/"/>
     
     <category term="STM32" scheme="http://blog.huaeryi.top/tags/STM32/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>51单片机入门教程</title>
-    <link href="http://blog.huaeryi.top/2023/07/29/51MCU/"/>
-    <id>http://blog.huaeryi.top/2023/07/29/51MCU/</id>
-    <published>2023-07-29T03:36:00.000Z</published>
-    <updated>2023-08-16T11:21:28.000Z</updated>
-    
-    
-    <summary type="html">&lt;h3 id=&quot;Links&quot;&gt;Links&lt;/h3&gt;
-&lt;ul class=&quot;lvl-0&quot;&gt;
-&lt;li class=&quot;lvl-2&quot;&gt;&lt;a href=&quot;https://www.bilibili.com/video/BV1Mb411e7re&quot;&gt;51单片机入门教程视频&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</summary>
-    
-    
-    
-    <category term="电子&amp;嵌入式" scheme="http://blog.huaeryi.top/categories/%E7%94%B5%E5%AD%90-%E5%B5%8C%E5%85%A5%E5%BC%8F/"/>
-    
-    
-    <category term="8051" scheme="http://blog.huaeryi.top/tags/8051/"/>
-    
-    <category term="MCU" scheme="http://blog.huaeryi.top/tags/MCU/"/>
-    
-    <category term="C" scheme="http://blog.huaeryi.top/tags/C/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>weblab Week 1</title>
-    <link href="http://blog.huaeryi.top/2023/07/23/weblab-Week-1/"/>
-    <id>http://blog.huaeryi.top/2023/07/23/weblab-Week-1/</id>
-    <published>2023-07-23T15:31:46.000Z</published>
-    <updated>2023-07-26T12:45:42.000Z</updated>
-    
-    
-    <summary type="html">&lt;h3 id=&quot;Intro-6&quot;&gt;Intro&lt;/h3&gt;
-&lt;p&gt;&lt;img src=&quot;/2023/07/23/weblab-Week-1/w1.png&quot; alt&gt;&lt;/p&gt;
-&lt;ul class=&quot;lvl-0&quot;&gt;
-&lt;li class=&quot;lvl-2&quot;&gt;这节课主要讲述前端知识和网络应用层有关内容，涉及到HTML、CSS、Javascript等等&lt;br&gt;
-&lt;img src=&quot;/2023/07/23/weblab-Week-1/w2.png&quot; alt&gt;&lt;/li&gt;
-&lt;li class=&quot;lvl-2&quot;&gt;其中HTML是骨架、CSS是排版和装饰、Javascript是大脑&lt;/li&gt;
-&lt;/ul&gt;</summary>
-    
-    
-    
-    <category term="前端" scheme="http://blog.huaeryi.top/categories/%E5%89%8D%E7%AB%AF/"/>
-    
-    
-    <category term="HTML" scheme="http://blog.huaeryi.top/tags/HTML/"/>
-    
-    <category term="CSS" scheme="http://blog.huaeryi.top/tags/CSS/"/>
-    
-    <category term="Javascript" scheme="http://blog.huaeryi.top/tags/Javascript/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Hung-yi Lee ML Lecture 3: Image as input</title>
-    <link href="http://blog.huaeryi.top/2023/07/05/Hung-yi-Lee-ML-Lecture3/"/>
-    <id>http://blog.huaeryi.top/2023/07/05/Hung-yi-Lee-ML-Lecture3/</id>
-    <published>2023-07-05T10:40:43.000Z</published>
-    <updated>2023-07-05T10:49:23.000Z</updated>
-    
-    
-    <summary type="html">&lt;h3 id=&quot;Convolutional-Neural-Network-CNN&quot;&gt;Convolutional Neural Network(CNN)&lt;/h3&gt;
-&lt;ul class=&quot;lvl-0&quot;&gt;
-&lt;li class=&quot;lvl-2&quot;&gt;卷积神经网络被广泛应用于图像识别领域，是一种带约束的神经网络架构，简化了Fully Connected Network的复杂性，并且对图像识别做了很多特化，另外值得一提的是，谷歌的AlphaGO也使用了卷积神经网络用于接收19*19的围棋棋盘输入，可见CNN的使用范围不仅仅是图像识别，具有相似结构的问题都可以使用CNN的模型进行训练。&lt;/li&gt;
-&lt;/ul&gt;</summary>
-    
-    
-    
-    <category term="机器学习" scheme="http://blog.huaeryi.top/categories/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/"/>
-    
-    
-    <category term="Python" scheme="http://blog.huaeryi.top/tags/Python/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Hung-yi Lee ML Lecture 2: What to do if my network fails to train</title>
-    <link href="http://blog.huaeryi.top/2023/07/05/Hung-yi-Lee-ML-Lecture2/"/>
-    <id>http://blog.huaeryi.top/2023/07/05/Hung-yi-Lee-ML-Lecture2/</id>
-    <published>2023-07-05T10:30:28.000Z</published>
-    <updated>2023-10-13T05:45:35.000Z</updated>
-    
-    
-      
-      
-        
-        
-    <summary type="html">&lt;h3 id=&quot;Optimization&quot;&gt;Optimization&lt;/h3&gt;
-&lt;ul class=&quot;lvl-0&quot;&gt;
-&lt;li class=&quot;lvl-2&quot;&gt;局部最小值 local minima&lt;/li&gt;
-&lt;li class=&quot;lvl-2&quot;&gt;鞍点 saddle</summary>
-        
-      
-    
-    
-    
-    <category term="机器学习" scheme="http://blog.huaeryi.top/categories/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/"/>
-    
-    
-    <category term="Python" scheme="http://blog.huaeryi.top/tags/Python/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>jupyter</title>
-    <link href="http://blog.huaeryi.top/2023/06/19/jupyter/"/>
-    <id>http://blog.huaeryi.top/2023/06/19/jupyter/</id>
-    <published>2023-06-19T11:42:48.000Z</published>
-    <updated>2023-06-19T11:46:39.000Z</updated>
-    
-    
-    <summary type="html">&lt;h3 id=&quot;Intro-5&quot;&gt;Intro&lt;/h3&gt;
-&lt;p&gt;jupyter是一个基于web的可交互的应用程序，广泛用于数据分析中，同时支持多种编程语言。&lt;/p&gt;
-&lt;h3 id=&quot;Links-24&quot;&gt;Links&lt;/h3&gt;
-&lt;ul class=&quot;lvl-0&quot;&gt;
-&lt;li class=&quot;lvl-2&quot;&gt;
-&lt;p&gt;&lt;a href=&quot;https://jupyter.org/try-jupyter/lab/&quot;&gt;jupyter lab&lt;/a&gt;&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;</summary>
-    
-    
-    
-    <category term="CS Tools" scheme="http://blog.huaeryi.top/categories/CS-Tools/"/>
-    
-    
-    <category term="jupyter" scheme="http://blog.huaeryi.top/tags/jupyter/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Common Code</title>
-    <link href="http://blog.huaeryi.top/2023/06/10/Common-Code/"/>
-    <id>http://blog.huaeryi.top/2023/06/10/Common-Code/</id>
-    <published>2023-06-10T08:47:39.000Z</published>
-    <updated>2023-06-12T16:01:01.000Z</updated>
-    
-    
-    <summary type="html">&lt;h3 id=&quot;ASCII码&quot;&gt;ASCII码&lt;/h3&gt;
-&lt;p&gt;&lt;img src=&quot;/2023/06/10/Common-Code/ASCII.png&quot; alt&gt;&lt;/p&gt;
-&lt;ul class=&quot;lvl-0&quot;&gt;
-&lt;li class=&quot;lvl-2&quot;&gt;&lt;a href=&quot;http://asciitable.com/&quot;&gt;ascii码参考网站&lt;/a&gt;&lt;/li&gt;
-&lt;li class=&quot;lvl-2&quot;&gt;\x1b -&amp;gt; ESC 很特殊， \x1b[ 后可以带上不同的东西，用于终端控制和仿真&lt;/li&gt;
-&lt;/ul&gt;</summary>
-    
-    
-    
-    <category term="CS Tools" scheme="http://blog.huaeryi.top/categories/CS-Tools/"/>
-    
-    
-    <category term="ASCII" scheme="http://blog.huaeryi.top/tags/ASCII/"/>
     
   </entry>
   

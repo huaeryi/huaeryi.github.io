@@ -1,5 +1,11 @@
+http://blog.huaeryi.top/2026/01/26/Rev-Python/
+http://blog.huaeryi.top/2026/01/21/Pwn-fmtstr/
+http://blog.huaeryi.top/2026/01/13/Pwn-stack-pivot/
+http://blog.huaeryi.top/2026/01/20/Pwn-rop/
 http://blog.huaeryi.top/2025/12/27/Pwn-ret2text/
 http://blog.huaeryi.top/2025/12/27/Pwn-Tools/
+http://blog.huaeryi.top/2026/01/20/Pwn-ret2shellcode/
+http://blog.huaeryi.top/2026/01/13/Pwn-ret2libc/
 http://blog.huaeryi.top/2025/08/20/AtCoder-Beginner-Contest-419/
 http://blog.huaeryi.top/2023/03/31/Literature-and-Philosophy/
 http://blog.huaeryi.top/2023/09/03/algorithm-note/
@@ -136,6 +142,7 @@ http://blog.huaeryi.top/tags/tmux/
 http://blog.huaeryi.top/tags/HTML/
 http://blog.huaeryi.top/tags/CSS/
 http://blog.huaeryi.top/tags/Javascript/
+http://blog.huaeryi.top/tags/reverse/
 http://blog.huaeryi.top/categories/%E7%94%B5%E5%AD%90-%E5%B5%8C%E5%85%A5%E5%BC%8F/
 http://blog.huaeryi.top/categories/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/
 http://blog.huaeryi.top/categories/Others/
